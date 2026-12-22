@@ -30,7 +30,7 @@
 
 ## Запуск
 
-Сохраните ноутбук и CSV в одной папке. Для запуска из репозитория нужен Python 3.12 и файл requirements.txt.
+При запуске ноутбук загружает [CSV из main](https://raw.githubusercontent.com/NastyaPich/project1/main/pinterest_clothes.csv). Если ссылка недоступна, он ищет файл `pinterest_clothes.csv` в рабочей папке, затем пробует GitHub CLI (`gh auth login` с доступом к репозиторию). Для проверки без доступа к приватному репозиторию передайте CSV вместе с ноутбуком. Для запуска из репозитория нужен Python 3.12 и файл requirements.txt.
 
 ```bash
 python -m venv .venv
