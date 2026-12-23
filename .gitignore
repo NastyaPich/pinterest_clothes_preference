@@ -3,3 +3,7 @@ exports/
 .ipynb_checkpoints/
 __pycache__/
 примерки.csv
+
+# Исходные фотографии доски
+clothes-*.zip
+clothes-*/
